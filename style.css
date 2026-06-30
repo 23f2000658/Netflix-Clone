@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: linear-gradient(
+            rgba(0,0,0,0.7),
+            rgba(0,0,0,0.7)
+        ),url("assets/images/bg.jpg");
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    height: 644px;
+    position: relative;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 80vw;
+    margin: auto;
+    height: 100px;
+}
+
+nav span{
+    font-size:38px;
+    color:red;
+    z-index: 10;
+}
+
+.op{
+    display:flex;
+    gap:13px;
+}
+
+nav img {
+    width: 145px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: "Martel Sans", sans-serif;
+    height: calc(100% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    padding: 0 30px;
+}
+
+.hero> :nth-child(1){
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+    text-align: center;
+}
+
+.hero> :nth-child(2){
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+    text-align: center;
+}
+
+.hero> :nth-child(3){
+    font-weight: 400;
+    font-size: 21px;
+    text-align: center;
+    margin-top:16px;
+    
+}
+
+.hero> :nth-child(4){
+    font-weight: 400;
+    font-size: 17px;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    
+}
+
+.separation{
+    height:7px;
+    background-color:rgb(71, 71, 71);
+}
+
+.btn{
+    padding:3px 8px;
+    font-weight: bold;
+    color:white;
+    background-color: rgb(248,243,243,0.021);
+    border: 1px solid rgb(116, 115, 115);
+    padding:7px 40px;
+    border-radius:5px;
+}
+
+.btn-red{
+    background-color:red;
+    color:white;
+    padding: 13px 44px;
+    font-size:20px;
+    border-radius: 6px;
+    border:none;
+}
+
+.hero-btn{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.main input{
+    padding:15px 150px 15px 15px;
+    border-radius: 4px;
+    background-color: rgba(23,23,23,0.7);
+    border: 1px solid rgb(147, 147, 147);
+    color:white;
+} 
+
+.btn-red-sm{
+    background-color:rgb(242, 11, 11);
+    color:white;
+    padding:8px 16px;
+    border-radius: 5px;
+    border:none;
+}
+
+.first{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 70vw;
+    margin:auto;
+    color:white;
+}
+
+.secimage {
+    position:relative;
+    margin-top:20px;
+}
+
+.secimage img{
+    width:555px;
+    position: relative;
+    z-index: 10;
+    
+}
+
+.secimage video{
+    position:absolute;
+    left:72px;
+    top:85px;
+    width:455px;
+}
+
+.first > div :first-child{
+    font-size: 48px;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+
+.first > div :nth-child(2){
+    font-size: 24px;
+}
+
+.faq h2 {
+    text-align: center;
+    font-size: 48px;
+}
+
+.faq{
+    background-color: black;
+    color:white;
+    padding:34px;
+}
+
+.faqbox:hover{
+    background-color: rgb(45, 44, 44);
+}
+.faqbox{
+    transition: all 0.5s ease-out;
+    display:flex;
+    justify-content: space-between;
+    margin: 24px auto;
+    font-size: 24px;
+    background-color: gray;
+    padding: 24px;
+    max-width: 60vw;
+    cursor: pointer;
+}
+
+footer{
+    color:white;
+    max-width: 60vw;
+    margin:auto;
+    padding-bottom : 10px;
+}
+
+footer .question{
+    padding: 20px 0;
+    text-align: center;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color:white;
+}
+
+.footer a{
+    font-size:14px;
+    color:white;
+}
+
+.footer-item{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+
+@media screen and (max-width: 1300px) {
+
+    nav{
+        max-width: 90vw;
+    }
+
+    .first > div :first-child{
+        font-size: 30px;
+    }
+
+    .first > div :nth-child(2){
+    font-size: 18px;
+    }
+
+    .secImg img {
+        width: 305px;
+    }
+
+    .secImg video {
+        width: 305px;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .hero> :nth-child(3) {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .faq h2 {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    footer {
+        max-width: 90vw;
+        padding: 75px 0;
+    }
+
+    .footer-item{
+        align-items: center;
+    }
+ 
+
+}
+
+@media screen and (max-width: 1300px) {
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+}
+
+
+.footer a {
+    font-size: 14px;
+    color: white;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
